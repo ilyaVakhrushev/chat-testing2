@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Автоответы — прототип 2</title>
+<meta name="claude:search" content="Интерактивный прототип мобильного приложения для юзабилити-теста: раздел сообщений арендодателя посуточного жилья. Пользователь находит новую функцию «Автоответы», настраивает сообщение гостю после оплаты брони и видит, как оно уходит автоматически. Выглядит как экран iPhone со списком чатов, чатами, формой и шторками.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="stage" id="stage">
+  <div class="phone" id="phone">
+    <div class="screen" id="screen">
+      <!-- экраны создаются скриптом -->
+      <div class="scrim" id="scrim"></div>
+      <div class="snack" id="snack"><i id="snackI"></i><span id="snackT"></span></div>
+      <button class="push" id="push" aria-label="Уведомление"></button>
+      <div class="kb" id="kb" aria-hidden="true"></div>
+      <div class="done" id="done">
+        <canvas id="confetti"></canvas>
+        <div class="ok"><svg width="48" height="48" viewBox="0 0 48 48" fill="none"><path d="M12 25l8 8 16-18" stroke="#2DA44E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h2>Задание выполнено!</h2>
+        <p>Вы настроили автоответ — теперь гость сразу получит ваше сообщение после оплаты брони.</p>
+        <p>Спасибо, что помогаете делать сервис удобнее.</p>
+        <button class="btn pr" id="doneBtn">Готово</button>
+        <div class="meta" id="doneMeta"></div>
+      </div>
+    </div>
+  </div>
+</div>
+<input type="file" id="pick" accept="image/*" multiple hidden>
+<script src="testlog.js"></script>
+<script src="icons.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
