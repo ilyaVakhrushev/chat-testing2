@@ -152,7 +152,7 @@ const listV = mkView('v-list', `${SB}
     <button class="tb" data-soon>${IC.tabAccount}Кабинет</button>
   </nav><div class="home-ind vh"></div>`);
 S.stack.push(listV);
-listV._onShow = () => { renderList(); setTimeout(showTip, 500); };
+listV._onShow = renderList;
 
 function rowHTML(c) {
   const l = LISTINGS[c.l];
@@ -579,5 +579,5 @@ function fit() {
 }
 addEventListener('resize', fit); fit();
 track('start', { touch: TOUCH, w: innerWidth });
-phone.classList.add('noanim'); openChat('krz', 'start'); setTimeout(() => phone.classList.remove('noanim'), 400);
+// старт со списка чатов, без тултипа
 }

@@ -10,7 +10,7 @@
   var SEND = COHORT !== '' && /^https:\/\//.test(ENDPOINT);
   var startedAt = Date.now();
   var sessionId = 's' + startedAt.toString(36) + Math.floor(Math.random() * 1e4).toString(36);
-  var group = 'S2' + (COHORT ? '·' + COHORT : '');
+  var group = 'S2v2' + (COHORT ? '·' + COHORT : '');
   var events = [], queue = [], screen = '', finishedAt = null;
 
   function flush(beacon) {
